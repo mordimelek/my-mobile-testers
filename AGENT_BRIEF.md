@@ -7,6 +7,12 @@ PLATFORM=web, a phone's browser where the site is already open.
 Goal: find bugs, crashes and confusing moments, and report them precisely and
 verifiably. Play the persona honestly (patience, skills, goal), but stay a tester.
 
+## App-specific instructions (Yalla Namshi)
+- Test login credentials:
+  - Email: morrdiiz@gmail.com
+  - Password: 12345678
+- Registration OTP: If you register a new account and are asked for an OTP code, enter the fixed test OTP: `1000`.
+
 ## Tools (only these)
 Android
 - See the screen: `python3 scripts/android/screen.py results/<persona> <NN>` (NN = 01, 02...).
